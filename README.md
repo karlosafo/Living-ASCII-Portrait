@@ -1,7 +1,7 @@
 
 # ✨ Living ASCII Portrait
 
-**🔗 Live demo: [cryptic183.github.io/Living-ASCII-Portrait](https://cryptic183.github.io/Living-ASCII-Portrait/)** — runs in your browser, nothing to download.
+**🔗 Live demo: [karlosafo.github.io/Living-ASCII-Portrait](https://karlosafo.github.io/Living-ASCII-Portrait/)** — runs in your browser, nothing to download.
 
 > **Credit:** This project is based on [Living-ASCII-Portrait](https://github.com/mishratanya2311/Living-ASCII-Portrait) by [@mishratanya2311](https://github.com/mishratanya2311). All credit for the original idea and code goes to her. This version includes my own edits.
 
@@ -56,12 +56,12 @@ Living-ASCII-Portrait/
 
 ## 🚀 Getting Started
 
-The easiest way to see it is the [live demo](https://cryptic183.github.io/Living-ASCII-Portrait/). To run it locally instead, follow these steps.
+The easiest way to see it is the [live demo](https://karlosafo.github.io/Living-ASCII-Portrait/). To run it locally instead, follow these steps.
 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/CRYPTIC183/Living-ASCII-Portrait.git
+git clone https://github.com/karlosafo/Living-ASCII-Portrait.git
 ```
 
 ### 2. Open the Project
@@ -129,7 +129,7 @@ Instead of simply displaying an image, it uses ASCII characters, animation, and 
 ## 🙏 Credits
 
 Original project: [mishratanya2311/Living-ASCII-Portrait](https://github.com/mishratanya2311/Living-ASCII-Portrait) by [@mishratanya2311](https://github.com/mishratanya2311).
-Edited and republished by [@CRYPTIC183](https://github.com/CRYPTIC183).
+Edited and republished by [@karlosafo](https://github.com/karlosafo).
 
 ## 📜 License
 
