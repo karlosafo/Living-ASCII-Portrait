@@ -3,6 +3,8 @@
 
 **🔗 Live demo: [cryptic183.github.io/Living-ASCII-Portrait](https://cryptic183.github.io/Living-ASCII-Portrait/)** — runs in your browser, nothing to download.
 
+> **Credit:** This project is based on [Living-ASCII-Portrait](https://github.com/mishratanya2311/Living-ASCII-Portrait) by [@mishratanya2311](https://github.com/mishratanya2311). All credit for the original idea and code goes to her. This version includes my own edits.
+
 An interactive, animated ASCII portrait built using HTML, CSS, and JavaScript. It transforms a portrait into a living digital artwork using ASCII characters, cinematic animations, and interactive visual effects.
 
 This project brings a static portrait to life with flowing hair, animated eyes, cursor interactions, and a cinematic zoom effect.
@@ -124,6 +126,11 @@ Instead of simply displaying an image, it uses ASCII characters, animation, and 
 
 **Built with code, creativity, and a little bit of imagination.**
 
+## 🙏 Credits
+
+Original project: [mishratanya2311/Living-ASCII-Portrait](https://github.com/mishratanya2311/Living-ASCII-Portrait) by [@mishratanya2311](https://github.com/mishratanya2311).
+Edited and republished by [@CRYPTIC183](https://github.com/CRYPTIC183).
+
 ## 📜 License
 
-No license has been specified for this project yet.
+The original project does not specify a license, so all rights to the original code remain with its author.
